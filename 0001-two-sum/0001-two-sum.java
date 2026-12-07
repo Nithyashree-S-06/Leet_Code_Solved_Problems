@@ -4,9 +4,7 @@ class Solution {
         for(int i=0; i<nums.length; i++){
             int comp = target - nums[i];
             if(hm.containsKey(comp)){
-                return new int[]{
-                    hm.get(comp), i
-                };
+                return new int[] {hm.get(comp), i};
             }
             hm.put(nums[i], i);
         }
